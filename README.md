@@ -191,3 +191,12 @@ Your unwavering commitment and expertise have been the driving force behind Deer
 ## Star History
 
 [![Star History Chart](https://star-history.dera.page/svg?repos=bytedance/deer-flow&type=Date)](https://star-history.dera.page/#bytedance/deer-flow&Date)
+
+---
+
+### Créditos e fonte original
+
+Este repositório é um fork de [bytedance/deer-flow](https://github.com/bytedance/deer-flow), criado e mantido pelos autores originais. Todo o crédito é deles.  
+Licença: MIT License (mantida sem alterações).
+
+**Fonte original:** https://github.com/bytedance/deer-flow
